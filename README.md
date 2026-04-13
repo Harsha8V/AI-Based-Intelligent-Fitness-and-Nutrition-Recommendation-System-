@@ -1,0 +1,2 @@
+# AI-Based Intelligent Fitness and Nutrition Recommendation System
+This project implements an advanced machine learning and Natural Language Processing (NLP) based health recommendation system. Transitioning from a deterministic, rule-based architecture to a probabilistic machine learning framework, this system leverages a Random Forest Classifier to predict optimal workout targeting and Term Frequency-Inverse Document Frequency (TF-IDF) vectorization to provide intelligent, semantic recipe matching.

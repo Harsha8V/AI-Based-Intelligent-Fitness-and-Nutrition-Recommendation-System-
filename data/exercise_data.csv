@@ -1,0 +1,175 @@
+name,primaryGroup,secondaryGroup,equipment,difficulty,rest,strain,MET,Time
+Push-ups,Chest,Triceps,Bodyweight,Easy,60,30,3.8,0
+Pull-ups,Back,Biceps,Bar,Hard,90,70,6.7,0
+Burpees,Full Body,Cardio,Bodyweight,Hard,60,60,8,1
+Dumbbell Squat,Legs,Glutes,Dumbbells,Moderate,60,50,4.5,0
+Dumbbell Bench Press,Chest,Triceps,Dumbbells,Moderate,60,50,4.8,0
+Dumbbell Fly,Chest,Shoulders,Dumbbells,Moderate,60,60,6,0
+Dumbbell Row,Back,Biceps,Dumbbells,Moderate,60,40,4.8,0
+Dumbbell Bicep Curl,Biceps,Forearms,Dumbbells,Moderate,60,35,3,0
+Dumbbell Tricep Extension,Triceps,Forearms,Dumbbells,Moderate,60,35,3.5,0
+Dumbbell Shoulder Press,Shoulders,Triceps,Dumbbells,Moderate,60,45,4.5,0
+Plank,Core,Shoulders,Bodyweight,Easy,0,20,2.5,1
+Sit-ups,Core,Hip Flexors,Bodyweight,Moderate,0,35,3.5,0
+Superman,Lower Back,Glutes,Bodyweight,Easy,0,20,3,0
+Wall Sits,Legs,Quadriceps,Bodyweight,Moderate,0,30,2.8,1
+Calf Raises,Calves,Lower Legs,Bodyweight,Easy,0,25,3,0
+Leg Raises,Core,Hip Flexors,Bodyweight,Moderate,0,30,2.8,0
+Hanging Leg Raises,Core,Hip Flexors,Pull-up Bar,Hard,0,50,4,0
+Tricep Dips,Triceps,Chest,Bodyweight,Moderate,0,35,3.5,0
+Incline Push-ups,Chest,Triceps,Bodyweight,Moderate,0,35,3.8,0
+Decline Push-ups,Chest,Triceps,Bodyweight,Moderate,0,35,5,0
+Diamond Push-ups,Chest,Triceps,Bodyweight,Hard,0,50,7.5,0
+Wide Grip Push-ups,Chest,Shoulders,Bodyweight,Moderate,0,35,5,0
+Close Grip Push-ups,Chest,Triceps,Bodyweight,Moderate,0,35,5,0
+Pike Push-ups,Shoulders,Triceps,Bodyweight,Hard,0,50,7.5,0
+Dumbbell Lunges,Legs,Glutes,Dumbbells,Moderate,60,45,5,1
+Dumbbell Renegade Row,Back,Chest,Dumbbells,Hard,60,70,8,1
+Dumbbell One-Arm Row,Back,Biceps,Dumbbells,Moderate,60,40,5,1
+Dumbbell Hammer Curl,Biceps,Forearms,Dumbbells,Moderate,60,35,5,1
+Dumbbell Concentration Curl,Biceps,Forearms,Dumbbells,Moderate,60,35,5,1
+Dumbbell Kickback,Triceps,Forearms,Dumbbells,Moderate,60,35,5,1
+Dumbbell Lateral Raise,Shoulders,Traps,Dumbbells,Moderate,60,45,5,1
+Dumbbell Front Raise,Shoulders,Traps,Dumbbells,Moderate,60,45,5,1
+Dumbbell Upright Row,Shoulders,Traps,Dumbbells,Moderate,60,45,5,1
+Dumbbell Reverse Fly,Shoulders,Back,Dumbbells,Moderate,60,45,5,1
+Dumbbell Shrugs,Traps,Shoulders,Dumbbells,Moderate,60,45,5,1
+Dumbbell Russian Twist,Core,Obliques,Dumbbells,Moderate,0,30,4,0
+Dumbbell Woodchopper,Core,Obliques,Dumbbells,Moderate,0,40,5,0
+Step-ups,Legs,Glutes,Bench,Moderate,60,35,5,1
+Box Jumps,Quadriceps,Glutes,Box,Hard,0,60,8,0
+Squats,Legs,Glutes,Bodyweight,Moderate,0,45,5,0
+Jumping Jacks,Full Body,Cardio,Bodyweight,Easy,0,35,8,1
+High Knees,Full Body,Cardio,Bodyweight,Moderate,0,35,8,1
+Butt Kicks,Hamstrings,Glutes,Bodyweight,Moderate,0,35,8,1
+Plank Jacks,Core,Shoulders,Bodyweight,Moderate,0,35,6,1
+Single Leg Deadlift,Legs,Glutes,Dumbbells,Moderate,60,45,4.8,0
+Split Squats,Legs,Glutes,Bodyweight,Moderate,60,40,5,0
+Boxer Squats,Legs,Glutes,Bodyweight,Hard,60,50,6,0
+Squat Jumps,Legs,Glutes,Bodyweight,Hard,0,80,8,1
+Reverse Lunge,Legs,Glutes,Bodyweight,Moderate,60,45,5,0
+Curtsy Lunges,Legs,Glutes,Bodyweight,Moderate,60,45,5,0
+Side Lunge,Legs,Glutes,Bodyweight,Moderate,60,45,5,0
+Plyometric Lunges,Legs,Glutes,Bodyweight,Hard,0,80,8,1
+Plank to Push-up,Core,Chest,Bodyweight,Moderate,0,40,6,1
+Diamond Sit-ups,Core,Hip Flexors,Bodyweight,Moderate,0,35,3.8,0
+Lying Leg Curls,Legs,Hamstrings,Bodyweight,Moderate,0,40,4.5,0
+Side Plank,Core,Obliques,Bodyweight,Easy,0,25,2.8,1
+Bear Crawl,Full Body,Cardio,Bodyweight,Moderate,0,50,6,1
+Crab Walk,Full Body,Cardio,Bodyweight,Moderate,0,50,6,1
+V-ups,Abdominals,Hip Flexors,Bodyweight,Hard,0,50,7,0
+Side Plank Oblique Crunches,Abdominals,Obliques,Bodyweight,Moderate,0,40,4,0
+Single-leg Squat,Quadriceps,Glutes,Bodyweight,Hard,30,70,5,0
+Jumping Squat,Quadriceps,Glutes,Bodyweight,Hard,30,80,8,1
+Box Jump,Quadriceps,Glutes,Box,Hard,0,85,8,1
+Broad Jump,Quadriceps,Glutes,Bodyweight,Hard,0,80,8,1
+Spiderman Push-ups,Chest,Triceps,Bodyweight,Hard,0,60,6,0
+Plyometric Push-ups,Chest,Triceps,Bodyweight,Hard,0,70,8,0
+Jump Rope,Cardiovascular,Calves,Jump Rope,Moderate,0,45,10,1
+Wall Sit,Quadriceps,Glutes,Bodyweight,Moderate,0,30,3,1
+Jump Squats,Quadriceps,Glutes,Bodyweight,Hard,0,70,8,0
+Lunges,Quadriceps,Glutes,Bodyweight,Moderate,30,50,5,0
+Dumbbell Thrusters,Quadriceps,Shoulders,Dumbbell,Hard,0,65,10,0
+Dumbbell Deadlift,Hamstrings,Lower Back,Dumbbell,Moderate,0,60,6,0
+Single-leg Deadlift,Hamstrings,Glutes,Bodyweight,Moderate,0,45,5,0
+Dumbbell Preacher Curl,Biceps,Forearms,Dumbbell,Moderate,0,50,6,0
+Dumbbell Pullover,Chest,Back,Dumbbell,Moderate,0,50,8,0
+Single-arm Dumbbell Row,Back,Biceps,Dumbbell,Moderate,0,50,8,0
+Lateral Box Jumps,Quadriceps,Glutes,Box,Hard,0,75,10,0
+Split Jumps,Quadriceps,Glutes,Bodyweight,Hard,0,70,8,0
+Dumbbell Goblet Squat,Quadriceps,Glutes,Dumbbell,Moderate,0,50,6,0
+Dumbbell Sumo Squat,Quadriceps,Glutes,Dumbbell,Moderate,0,55,6,0
+Plank Taps,Abdominals,Obliques,Bodyweight,Moderate,0,40,3.5,0
+Single-leg Glute Bridge,Glutes,Hamstrings,Bodyweight,Moderate,0,50,4,0
+Donkey Kicks,Glutes,Hamstrings,Bodyweight,Moderate,0,35,6,1
+Fire Hydrants,Glutes,Abductors,Bodyweight,Moderate,0,35,6.5,1
+Dumbbell Step-ups,Quadriceps,Glutes,Dumbbell,Moderate,0,55,6,0
+Dumbbell Bulgarian Split Squat,Quadriceps,Glutes,Dumbbell,Hard,0,65,5.5,0
+Dumbbell Overhead Press,Shoulders,Triceps,Dumbbell,Moderate,0,60,5,0
+Dumbbell Skull Crushers,Triceps,None,Dumbbell,Moderate,0,50,4.5,0
+Dumbbell Kickbacks,Triceps,None,Dumbbell,Moderate,0,45,4.5,0
+Dumbbell Bicep Curls,Biceps,Forearms,Dumbbell,Moderate,0,50,4.5,0
+Dumbbell Concentration Curls,Biceps,Forearms,Dumbbell,Moderate,0,45,4,0
+Dumbbell Arnold Press,Shoulders,Triceps,Dumbbell,Moderate,0,65,5.5,0
+Dumbbell Chest Fly,Chest,None,Dumbbell,Moderate,0,50,4.5,0
+Dumbbell Chest Press,Chest,Triceps,Dumbbell,Moderate,0,55,5,0
+Dumbbell Bent Over Row,Back,Biceps,Dumbbell,Moderate,0,55,5,0
+Dumbbell Lunge,Quadriceps,Glutes,Dumbbell,Moderate,0,50,5.5,0
+Dumbbell Step Up,Quadriceps,Glutes,Dumbbell,Moderate,0,55,5.5,0
+Lateral Lunges,Quadriceps,Glutes,Bodyweight,Moderate,0,50,4.5,0
+Skater Jumps,Quadriceps,Glutes,Bodyweight,Hard,0,70,6,1
+Leg Press,Quadriceps,Glutes,Machine,Moderate,0,60,6,0
+Hip Thrust,Glutes,Hamstrings,Bodyweight,Moderate,0,50,5,0
+Single Leg Hip Thrust,Glutes,Hamstrings,Bodyweight,Moderate,0,55,5.5,1
+Cable Chest Fly,Chest,None,Cable,Moderate,0,50,3.5,0
+Cable Chest Press,Chest,Triceps,Cable,Moderate,0,55,3.5,0
+Cable Row,Back,Biceps,Cable,Moderate,0,50,3.5,0
+Cable Lat Pulldown,Back,Biceps,Cable,Moderate,0,55,3.5,0
+Cable Face Pulls,Shoulders,Rear Delts,Cable,Moderate,0,50,3.5,0
+Cable Bicep Curls,Biceps,Forearms,Cable,Moderate,0,50,3.5,0
+Cable Tricep Pushdowns,Triceps,None,Cable,Moderate,0,50,3.5,0
+Reverse Cable Crossover,Chest,None,Cable,Moderate,0,50,3.5,0
+Cable Lateral Raises,Shoulders,None,Cable,Moderate,0,50,3.5,0
+Cable Front Raises,Shoulders,None,Cable,Moderate,0,50,3.5,0
+Bulgarian Bag Swings,Full Body,None,Bulgarian Bag,Hard,0,70,6,1
+Bulgarian Bag Squats,Quadriceps,Glutes,Bulgarian Bag,Moderate,0,55,4,0
+Bulgarian Bag Lunges,Quadriceps,Glutes,Bulgarian Bag,Moderate,0,50,4,0
+Bulgarian Bag Cleans,Full Body,None,Bulgarian Bag,Hard,0,70,6,1
+Bulgarian Bag Snatch,Full Body,None,Bulgarian Bag,Hard,0,70,6,1
+Bulgarian Bag Shouldering,Full Body,None,Bulgarian Bag,Hard,0,70,6,1
+Bulgarian Bag Push Press,Shoulders,Triceps,Bulgarian Bag,Moderate,0,65,4.5,0
+Bulgarian Bag Turkish Get Up,Full Body,None,Bulgarian Bag,Hard,0,70,6,1
+Kettlebell Swings,Full Body,None,Kettlebell,Hard,0,70,6,1
+Kettlebell Snatch,Full Body,None,Kettlebell,Hard,0,70,6,1
+Kettlebell Clean,Full Body,None,Kettlebell,Hard,0,70,6,1
+Kettlebell Goblet Squat,Quadriceps,Glutes,Kettlebell,Moderate,30,55,4,0
+Kettlebell Lunges,Quadriceps,Glutes,Kettlebell,Moderate,0,50,4,0
+Kettlebell Sumo Deadlift,Hamstrings,Glutes,Kettlebell,Moderate,0,60,5.5,0
+Kettlebell Overhead Press,Shoulders,Triceps,Kettlebell,Moderate,0,60,4,0
+Kettlebell Lateral Raises,Shoulders,None,Kettlebell,Moderate,0,50,3,0
+Kettlebell Front Raises,Shoulders,None,Kettlebell,Moderate,0,50,3,0
+Kettlebell High Pulls,Back,Shoulders,Kettlebell,Moderate,0,55,5,0
+Kettlebell Renegade Rows,Back,Triceps,Kettlebell,Moderate,0,60,4.5,0
+Kettlebell Windmill,Obliques,Glutes,Kettlebell,Moderate,0,50,3.5,0
+Kettlebell Russian Twist,Obliques,None,Kettlebell,Moderate,0,50,3.5,0
+Kettlebell Figure 8's,Obliques,None,Kettlebell,Moderate,0,50,3.5,0
+Kettlebell Halo,Shoulders,Triceps,Kettlebell,Moderate,0,50,3,0
+Kettlebell One Arm Swing,Full Body,None,Kettlebell,Moderate,0,65,6,0
+Kettlebell Clean and Jerk,Full Body,None,Kettlebell,Hard,0,70,7,0
+Kettlebell Turkish Get Up,Full Body,None,Kettlebell,Hard,0,70,5.5,0
+Bent Over Rear Delt Fly,Shoulders,Rear Delts,Dumbbell,Moderate,0,50,3.5,0
+Upright Rows,Shoulders,None,Dumbbell,Moderate,0,55,3.5,0
+Tricep Kickbacks,Triceps,None,Dumbbell,Moderate,0,50,3,0
+Reverse Fly,Back,Rear Delts,Dumbbell,Moderate,0,50,3.5,0
+Mountain Climbers,Core,Quadriceps,Bodyweight,Hard,0,70,8,1
+Tuck Jumps,Full Body,None,Bodyweight,Hard,0,70,10,1
+Box Jumps,Full Body,None,Box,Hard,0,70,8,0
+Bulgarian Split Squat,Quadriceps,Glutes,Dumbbell,Moderate,60,80,4,1
+Single-Arm Dumbbell Row,Back,Biceps,Dumbbell,Moderate,45,70,3,1
+Single-Leg Deadlift,Hamstrings,Glutes,Dumbbell,Moderate,60,75,4,1
+Single-Arm Dumbbell Overhead Press,Shoulders,Triceps,Dumbbell,Moderate,45,70,3,1
+Incline Bench Press,Chest,Triceps,Barbell,Moderate,60,80,5,1
+Decline Bench Press,Chest,Triceps,Barbell,Moderate,60,80,5,1
+Kettlebell Swing,Hamstrings,Glutes,Kettlebell,Moderate,60,75,6,0
+Kettlebell Turkish Get-Up,Core,Shoulders,Kettlebell,Moderate,60,80,2,1
+Side Lying Leg Raises,Abdominals,Hip flexors,Bodyweight,Easy,30,50,2,1
+Bicycle Crunches,Abdominals,Obliques,Bodyweight,Easy,30,50,2,1
+Plank with Hip Dips,Abdominals,Obliques,Bodyweight,Moderate,45,70,3,1
+Push Press,Shoulders,Triceps,Barbell,Moderate,45,70,5,0
+Close Grip Bench Press,Chest,Triceps,Barbell,Moderate,60,75,5,0
+Barbell Curls,Biceps,Forearms,Barbell,Easy,30,50,2,1
+Hammer Curls,Biceps,Forearms,Dumbbell,Easy,30,50,2,1
+Reverse Curls,Biceps,Forearms,Dumbbell,Moderate,45,70,2,1
+Rope Tricep Extensions,Triceps,Forearms,Cable machine,Moderate,60,80,3,1
+Lateral Pull-Downs,Back,Biceps,Cable machine,Moderate,60,75,4,1
+Barbell Shrugs,Upper trapezius,None,Barbell,Moderate,60,80,4,1
+Dumbbell Flys,Chest,Shoulders,Dumbbell,Moderate,45,70,3,1
+Box Jumps,Quadriceps,Glutes,Box,Moderate,60,80,8,1
+Medicine Ball Slams,Core,Shoulders,Medicine ball,Moderate,45,70,6,0
+Medicine Ball Push-Ups,Chest,Triceps,Medicine ball,Moderate,60,75,5.5,1
+Medicine Ball Sit-Ups,Abdominals,Obliques,Medicine ball,Easy,30,50,4,1
+Reverse Crunches,Abdominals,Obliques,Bodyweight,Easy,30,50,2.5,1
+Plank with Knee to Elbow,Abdominals,Obliques,Bodyweight,Moderate,60,75,4,1
+Diamond Push-Ups,Chest,Triceps,Bodyweight,Moderate,45,70,5,0
+Pike Push-Ups,Shoulders,Triceps,Bodyweight,Moderate,60,75,4.5,0
+Russian Twists,Obliques,Abdominals,Bodyweight,Moderate,45,70,4.5,0

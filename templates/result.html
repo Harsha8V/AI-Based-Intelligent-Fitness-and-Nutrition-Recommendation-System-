@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Personalized Plan</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f6f8;
+            color: #333333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 40px 20px;
+        }
+        .container {
+            background: #ffffff;
+            padding: 40px 50px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            border: 1px solid #e1e4e8;
+            width: 100%;
+            max-width: 600px;
+        }
+        h2 {
+            text-align: center;
+            color: #24292e;
+            margin-bottom: 35px;
+            font-size: 1.8em;
+        }
+        .section-card {
+            background: #ffffff;
+            border-left: 4px solid #0366d6;
+            padding: 15px 20px;
+            margin-bottom: 25px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+            border-radius: 0 4px 4px 0;
+        }
+        .section-card h3 {
+            margin-top: 0;
+            color: #24292e;
+            font-size: 1.1em;
+            margin-bottom: 10px;
+        }
+        .section-card p, .section-card pre {
+            margin: 0;
+            color: #4a4a4a;
+            font-size: 1em;
+            line-height: 1.6;
+        }
+        pre {
+            font-family: Arial, Helvetica, sans-serif;
+            white-space: pre-wrap;
+            background: none;
+            padding: 0;
+            border: none;
+        }
+        .btn-back {
+            display: block;
+            width: 100%;
+            padding: 14px;
+            background-color: #f1f8ff;
+            color: #0366d6;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 4px;
+            border: 1px solid #c8e1ff;
+            font-size: 16px;
+            font-weight: bold;
+            margin-top: 30px;
+            box-sizing: border-box;
+            transition: background-color 0.2s ease;
+        }
+        .btn-back:hover {
+            background-color: #def;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Your Personalized Action Plan</h2>
+        
+        <div class="section-card">
+            <h3>Workout Routine</h3>
+            <p>{{ workout }}</p>
+        </div>
+
+        <div class="section-card">
+            <h3>Why This Routine?</h3>
+            <p>{{ explanation }}</p>
+        </div>
+
+        <div class="section-card" style="border-left-color: #28a745;">
+            <h3>Daily Nutrition Protocol</h3>
+            <pre>{{ diet }}</pre>
+        </div>
+
+        <div class="section-card" style="border-left-color: #f66a0a;">
+            <h3>Meal Recommendations</h3>
+            <pre>{{ recipe }}</pre>
+        </div>
+
+        <a href="/" class="btn-back">Update My Details</a>
+    </div>
+</body>
+</html>
